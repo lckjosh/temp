@@ -100,10 +100,7 @@ def recover():
         if out:
             try:
                 out_s = out.decode(errors='ignore')
-                if "flag" in out_s.lower() or "correct" in out_s.lower() or "congrat" in out_s.lower():
-                    print("Service output suggests success! stdout:")
-                    print(out_s)
-                    break
+                print(out_s)
             except:
                 pass
 
